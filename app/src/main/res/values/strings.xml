@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginApp</string>
+    <string name="login_title">Inicia sesión</string>
+    <string name="nombre">Nombre</string>
+    <string name="password">Contraseña</string>
+    <string name="entrar">Entrar</string>
+    <string name="completar_campos">Completa todos los campos</string>
+    <string name="clave_incorrecta">Clave incorrecta</string>
+    <string name="bienvenido">Bienvenido</string>
+</resources>
+
